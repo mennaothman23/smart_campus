@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Smart Campus
+.env
+*.db
+chroma_db/
+.dart_tool/
+build/
